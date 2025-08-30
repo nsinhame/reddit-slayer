@@ -1,0 +1,31 @@
+# Example Subreddits Configuration for RddtSlayer 🗡️
+# Copy this file to 'subreddits.txt' and customize your targets!
+
+# Popular Video Subreddits
+funny
+aww
+gifs
+videos
+
+# High-Quality Content
+interestingasfuck
+nextfuckinglevel
+oddlysatisfying
+
+# Feel-Good Content
+mademesmile
+wholesomememes
+AnimalsBeingDerps
+
+# Add your favorite subreddits below:
+# gaming
+# science
+# technology
+# nature
+# sports
+
+# Pro Tips:
+# - Lines starting with # are comments (ignored)
+# - One subreddit per line
+# - No need for r/ prefix
+# - Case doesn't matter
